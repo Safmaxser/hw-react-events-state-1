@@ -36,3 +36,53 @@
     transform: rotate(360deg);
   }
 }
+
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  margin: auto;
+  width: 936px;  
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.toolbar__button {
+  padding: 6px 18px 7px;
+  background-color: transparent;
+  font-weight: 600;
+  color: #555555;
+  border: 1px solid #555555;
+  cursor: pointer;
+}
+
+.selected-button {
+  background-color: #555555;
+  color: #FFFFFF;
+}
+
+.project-list {
+  width: 936px;
+  column-count: 3;
+}
+
+.project-list__item {
+  display: flex;
+  margin-top: 18px;
+  width: 300px;
+}
+
+.project-list__item:first-child {
+  margin-top: 0;
+}
+
+.project-list__img {
+  width: 100%;
+}
