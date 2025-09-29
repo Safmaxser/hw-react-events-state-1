@@ -11,9 +11,15 @@ export default class Portfolio extends Component {
 
   changeFilter = (event) => {    
     const newFilter = event.target.textContent;
+    let newShow;
+    if (newFilter === 'All') {
+      newShow = this.props.projects;
+    } else {
+      newShow = this.props.projects.filter((item) => item.category === newFilter);
+    }
     this.setState({
       filter: newFilter,
-      show: this.props.projects.filter((item) => newFilter === 'All' || item.category === newFilter)
+      show: newShow
     });
   };
 
